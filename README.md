@@ -14,8 +14,8 @@ Project K1T is still in the work.
 
 ## V0.32 — Storage cleanup
 - Disabled exit traces and persistent diagnostic snapshots; live notices remain.
-- Retained K1T(PATCHED) exit behavior, existing Title ID and user features.(EXIT CRASH FIX)
-- K1T(Kill In Time)
+- Retained K1T exit behavior, existing Title ID and user features.
+- K1T(Kill In Time)(CODENAME I USED FOR THE FIX)
 
 -------------------------
 
