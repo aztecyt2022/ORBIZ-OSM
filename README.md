@@ -1,7 +1,28 @@
-# ORBIZ-OSM
+# R3D ORB1S OS+ — Changelog
 
-APP RETIRED!
-MAYBE!
+-------------------------
+First public launch!
+Not the planned release for the upcoming homebrew.
+this is a homebrew app I was building before that so due to how the release schedule works for me this came first!
+
+Project K1T is still in the work. 
 
 
-ORBIZ-OSM
+
+
+-------------------------
+
+## V0.32 — Storage cleanup
+- Disabled exit traces and persistent diagnostic snapshots; live notices remain.
+- Retained K1T(PATCHED) exit behavior, existing Title ID and user features.(EXIT CRASH FIX)
+- K1T(Kill In Time)
+
+-------------------------
+
+## V0.31 — OS+
+- Updated PS4 package title.
+- Version History first OS+ release.
+- Retained five tabs, categorized websites, music controls and existing themes.
+- Retained the K1T(EXIT PATCH) shell-managed exit method.
+- Preserved title ID OSMZ00101 and `/data/ORBIZOSM/` for existing settings compatibility.
+- Library and native Discord integration remain removed.
