@@ -5,7 +5,7 @@ First public launch!
 Not the planned release for the upcoming homebrew.
 this is a homebrew app I was building before that so due to how the release schedule works for me this came first!
 
-Project K1T is still in the work. 
+R3D K1T is now Public at version 2.24/5. 
 
 
 
