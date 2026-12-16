@@ -15,10 +15,3 @@ you do not need to manually download this app if you have R3D K1T installed and 
 -------------------------
 First public launch!
 ------------------------
-Not the planned release for the upcoming homebrew.
-this is a homebrew app I was building before that so due to how the release schedule works for me this came first!
--------------------------
--------------------------
--------------------------
--------------------------
-
